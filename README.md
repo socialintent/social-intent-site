@@ -76,6 +76,16 @@ That one change adds Ampersand to the menu and footer, puts the film and the "10
 
 The strapline on the page is the web/email version from the strapline system: "A room to meet, learn, and back each other's aims."
 
+## Welsh pages (Cymraeg)
+
+Six core pages have a Welsh version in `src/cy/`: home (`/cy/`), charities (`/cy/elusennau`), companies (`/cy/cwmniau`), tender evidence (`/cy/tystiolaeth-tendr`), about (`/cy/amdanom`) and contact (`/cy/cysylltu`), plus a Welsh thank-you page. Welsh menu, dropdown and footer wording lives in `src/_data/i18n.json`. Each English page names its Welsh pair with `altUrl:` in its front matter, and each Welsh page names its English pair.
+
+The Welsh text is a first draft and **must be checked by a professional Welsh translator before it goes public**. Until then the Welsh pages are hidden: no Cymraeg switch on the English pages, left out of the sitemap, and marked `noindex`. You can still open them at `/cy/` to review.
+
+To switch Welsh on once it has been checked: in `src/_data/site.json` change `"cymraeg": { "listed": false }` to `true` and push. That adds the Cymraeg/English switch to the header and footer of every paired page, adds the Welsh pages to the sitemap, adds `hreflang` links for search engines, and removes the `noindex` tag.
+
+Pages without a Welsh version (case studies, insights, guides, SORP, income review, how we work, straight answers) link to the English page, marked "(Saesneg)" or "tudalen Saesneg".
+
 ## Search and AI visibility (SEO, AEO, GEO)
 
 Done in the templates, so every new page gets it automatically:

@@ -40,3 +40,12 @@
 /social-value-tenders.html  /tender-evidence  301!
 /sorp  /sorp-impact-reporting  301!
 /sorp.html  /sorp-impact-reporting  301!
+
+# Welsh pages: one clean address each
+/cy/index.html  /cy/  301!
+/cy/elusennau.html  /cy/elusennau  301!
+/cy/cwmniau.html  /cy/cwmniau  301!
+/cy/tystiolaeth-tendr.html  /cy/tystiolaeth-tendr  301!
+/cy/amdanom.html  /cy/amdanom  301!
+/cy/cysylltu.html  /cy/cysylltu  301!
+/cymraeg  /cy/  301

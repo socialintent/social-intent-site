@@ -1,0 +1,66 @@
+{
+  "cy": {
+    "nav": [
+      { "label": "Elusennau", "href": "cy/elusennau.html" },
+      { "label": "Cwmnïau", "href": "cy/cwmniau.html" },
+      { "label": "Gwaith", "href": "work.html" },
+      { "label": "Canllawiau", "href": "guides.html" },
+      { "label": "Syniadau", "href": "insights.html" },
+      { "label": "Amdanom", "href": "cy/amdanom.html" }
+    ],
+    "menus": {
+      "cy/elusennau.html": {
+        "intro": "Ar gyfer elusennau, sefydliadau a chlybiau",
+        "all": "Holl wasanaethau elusennau",
+        "items": [
+          { "label": "Adolygiad strategol", "note": "Adroddiad ffrind beirniadol, gyda phenderfyniadau'n barod i'w cofnodi", "href": "cy/elusennau.html#gwasanaethau" },
+          { "label": "Theori Newid a fframwaith effaith", "note": "O ddiben i ganlyniadau i dystiolaeth", "href": "cy/elusennau.html#gwasanaethau" },
+          { "label": "Strategaeth incwm ac achosion dros gefnogaeth", "note": "Model incwm wedi'i gostio a rhestr o gyllidwyr", "href": "cy/elusennau.html#gwasanaethau" },
+          { "label": "Adolygiad Cyfleoedd Incwm", "note": "£5,000 + TAW sefydlog · tudalen Saesneg", "href": "income-diversification.html" },
+          { "label": "Adrodd ar effaith SORP 2026", "note": "O £550 + TAW · tudalen Saesneg", "href": "sorp-impact-reporting.html" },
+          { "label": "Offeryn mesur effaith", "note": "Mynediad cynnar", "href": "https://impact.social-intent.com" }
+        ]
+      },
+      "cy/cwmniau.html": {
+        "intro": "Ar gyfer cwmnïau a busnesau sy'n cynnig am gontractau cyhoeddus",
+        "all": "Holl wasanaethau cwmnïau",
+        "items": [
+          { "label": "Tystiolaeth tendr", "note": "Gwiriad am ddim, yna o £7,500 + TAW", "href": "cy/tystiolaeth-tendr.html", "featured": true },
+          { "label": "Strategaeth a mesur gwerth cymdeithasol", "note": "Beth rydych chi'n sefyll drosto, wedi'i fesur yn onest", "href": "cy/cwmniau.html#gwasanaethau" },
+          { "label": "Strategaeth partneriaeth ag elusennau", "note": "Partneriaethau sy'n werth mwy na siec", "href": "cy/cwmniau.html#gwasanaethau" }
+        ]
+      },
+      "cy/amdanom.html": {
+        "intro": "Pwy ydyn ni a sut rydyn ni'n gweithio",
+        "all": "Am Social Intent",
+        "items": [
+          { "label": "Sut rydyn ni'n gweithio", "note": "Y Model Mewnwelediad Strategol™ · tudalen Saesneg", "href": "how-we-work.html" },
+          { "label": "Atebion plaen", "note": "Ffioedd, amserlenni a beth i'w ddisgwyl · tudalen Saesneg", "href": "questions.html" }
+        ]
+      }
+    },
+    "bookCall": "Trefnu galwad",
+    "menuLabel": "Dewislen",
+    "menuSuffix": "dewislen",
+    "contactHref": "cy/cysylltu.html",
+    "homeHref": "cy/index.html",
+    "skip": "Neidio i'r cynnwys",
+    "homeLabel": "Hafan Social Intent",
+    "footerBig": "Gadewch i ni wneud y gwahaniaeth rydych chi'n ei wneud <span>yn amhosib ei anwybyddu.</span>",
+    "bookCall30": "Trefnu galwad 30 munud",
+    "sendMessage": "Anfon neges",
+    "talkToUs": "Siaradwch â ni",
+    "findYourWay": "Dewch o hyd i'ch ffordd",
+    "footerExtra": [
+      { "label": "Tystiolaeth tendr", "href": "cy/tystiolaeth-tendr.html" },
+      { "label": "Sut rydyn ni'n gweithio", "href": "how-we-work.html" },
+      { "label": "Atebion plaen", "href": "questions.html" },
+      { "label": "Cysylltu", "href": "cy/cysylltu.html" }
+    ],
+    "registeredOffice": "Swyddfa gofrestredig:",
+    "registeredIn": "Cofrestrwyd yng Nghymru a Lloegr, rhif cwmni",
+    "vat": "Rhif TAW",
+    "privacy": "Preifatrwydd",
+    "terms": "Telerau"
+  }
+}

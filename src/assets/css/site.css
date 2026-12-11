@@ -677,3 +677,7 @@ body:has(.cta-band) .site-footer { padding-top: clamp(2.5rem, 5vw, 4rem); }
 .offer-price { font-family: var(--font-display); font-weight: 700; margin-top: .4rem !important; }
 .tile-dark .offer-price { color: var(--yellow); }
 @media (max-width: 860px) { .strands { grid-template-columns: minmax(0, 1fr); } }
+
+/* Language switch ----------------------------------------------------------- */
+.lang-switch { font-family: var(--font-display); font-weight: 700; font-size: .85rem; color: var(--paper); border: 1px solid var(--ink-line); border-radius: var(--pill); padding: .45rem .8rem; white-space: nowrap; }
+.lang-switch:hover { border-color: var(--yellow); color: var(--yellow); }

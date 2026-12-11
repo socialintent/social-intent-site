@@ -1,0 +1,154 @@
+---
+layout: base.njk
+lang: cy
+title: Social Intent
+titleFull: "Social Intent | Strategaeth elusennau, effaith a gwerth cymdeithasol"
+description: "Ffrind beirniadol i elusennau a'r cwmnïau sy'n eu cefnogi: eglurder diben, tystiolaeth o effaith, a'r incwm a'r partneriaethau sy'n dilyn."
+permalink: cy/index.html
+altUrl: index.html
+---
+<section class="hero">
+  <canvas class="hero-canvas" id="hero-canvas" aria-hidden="true"></canvas>
+  <svg class="hero-rings-static" viewBox="0 0 250 232" aria-hidden="true" focusable="false">
+    <circle class="hr-big hr-spin" cx="96" cy="116" r="96"/>
+    <circle class="hr-small hr-spin hr-spin-back" cx="202" cy="47" r="40"/>
+    <circle class="hr-small hr-spin hr-spin-back" cx="202" cy="185" r="40"/>
+  </svg>
+  <div class="wrap hero-inner">
+    <div>
+      <p class="eyebrow" style="color:var(--yellow)">Strategaeth · Effaith · Incwm · Gwerth cymdeithasol</p>
+      <h1>Ffrind beirniadol i elusennau, <em>a</em> i'r cwmnïau sy'n eu cefnogi.</h1>
+      <p class="lead">Eglurder am eich diben. Tystiolaeth o'r gwahaniaeth rydych chi'n ei wneud. A'r incwm, y partneriaethau a'r twf sy'n dilyn pan fydd y ddau yn eu lle.</p>
+      <div class="btn-row">
+        <a class="btn btn-yellow" href="{{ root }}cy/cysylltu.html">Trefnwch alwad 30 munud am ddim</a>
+        <a class="btn btn-ghost" href="{{ root }}cy/tystiolaeth-tendr.html">Colli marciau gwerth cymdeithasol mewn tendrau?</a>
+      </div>
+    </div>
+    <aside class="hero-side">
+      <strong>Tri deg mlynedd ar ddwy ochr y bwrdd</strong>
+      Prif weithredwr, cyfarwyddwr marchnata, codwr arian, ymddiriedolwr ac ymgynghorydd. Rydyn ni'n gwybod beth mae byrddau'n ei ofyn go iawn, beth mae cyllidwyr yn ei ddarllen go iawn, a beth sy'n gwneud i bartneriaeth bara.
+      <span class="handwritten">For growth. For good.</span>
+    </aside>
+  </div>
+  <span class="hero-scroll">Sgroliwch</span>
+</section>
+
+<div class="marquee" aria-label="Sefydliadau rydyn ni wedi gweithio gyda nhw">
+  <div class="marquee-track">
+    {% for pass in [1, 2] %}
+    <ul{% if pass == 2 %} aria-hidden="true"{% endif %}>
+      {% for c in clients %}{% if c.logo %}<li><img src="/assets/img/clients/{{ c.logo }}" alt="{{ c.name }}" width="150" height="60" decoding="async"></li>{% endif %}{% endfor %}
+    </ul>
+    {% endfor %}
+  </div>
+</div>
+
+<section class="doors">
+  <a class="door door-charity" href="{{ root }}cy/elusennau.html">
+    <div class="door-inner">
+      <p class="eyebrow">Os ydych chi'n arwain elusen</p>
+      <h2>Strategaeth y gall eich bwrdd weithredu arni. Effaith y mae cyllidwyr yn ei chredu.</h2>
+      <p>Adolygiad gonest o ble rydych chi go iawn, Theori Newid sy'n cysylltu'r hyn rydych chi'n ei wneud â'r hyn sy'n newid, a chynllun incwm gyda'r dystiolaeth y tu ôl iddo.</p>
+      <span class="arrow-link">Ar gyfer elusennau</span>
+    </div>
+  </a>
+  <div class="doors-amp" aria-hidden="true">&amp;</div>
+  <a class="door door-company" href="{{ root }}cy/cwmniau.html">
+    <div class="door-inner">
+      <p class="eyebrow">Os ydych chi'n rhedeg busnes</p>
+      <h2>Gwerth cymdeithasol sy'n ennill gwaith. Rhoi sy'n golygu rhywbeth.</h2>
+      <p>Mae gwerth cymdeithasol bellach yn cael ei sgorio mewn tendrau, a'i ddarllen gan gwsmeriaid a staff. Rydyn ni'n eich helpu i'w ddewis, ei fesur a'i ddangos.</p>
+      <span class="arrow-link">Ar gyfer cwmnïau</span>
+    </div>
+  </a>
+</section>
+
+<section class="block on-black">
+  <div class="wrap">
+    <div class="head">
+      <h2>Beth rydyn ni'n ei wneud</h2>
+      <p>Ymgynghoriaeth yn y DU dan arweiniad Matthew Hickey yw Social Intent. Rydyn ni'n helpu elusennau, sefydliadau a chwmnïau gyda strategaeth, tystiolaeth o effaith, incwm a gwerth cymdeithasol, fel ffrind beirniadol: yn glir am ddiben, yn onest am dystiolaeth, ac yn ymarferol am arian.</p>
+    </div>
+    <ol class="strands">
+      <li>
+        <span class="strand-num" aria-hidden="true">I</span>
+        <h3>Strategaeth a Theori Newid</h3>
+        <p>Beth i fuddsoddi ynddo nesaf, beth i roi'r gorau iddo, a'r edefyn o ddiben i raglenni i ganlyniadau. Penderfyniadau'n barod i'w cofnodi.</p>
+        <a class="arrow-link" href="{{ root }}cy/elusennau.html#gwasanaethau">Strategaeth i elusennau</a>
+      </li>
+      <li>
+        <span class="strand-num" aria-hidden="true">II</span>
+        <h3>Tystiolaeth o effaith</h3>
+        <p>Beth sy'n newid oherwydd eich gwaith, wedi'i fesur yn onest, ar ffurf y gall cyllidwyr, ymddiriedolwyr, gwerthuswyr a'r SORP newydd ei defnyddio.</p>
+        <a class="arrow-link" href="{{ root }}sorp-impact-reporting.html" hreflang="en">Effaith ac adrodd (Saesneg)</a>
+      </li>
+      <li>
+        <span class="strand-num" aria-hidden="true">III</span>
+        <h3>Incwm a gwerth cymdeithasol</h3>
+        <p>Cynlluniau incwm wedi'u costio i elusennau. Gwerth cymdeithasol a thystiolaeth tendr i gwmnïau. Partneriaethau sy'n werth mwy na siec.</p>
+        <a class="arrow-link" href="{{ root }}cy/cwmniau.html">Gwerth cymdeithasol i gwmnïau</a>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="block on-soft">
+  <div class="wrap">
+    <div class="head">
+      <h2>Dechreuwch gyda phris sefydlog</h2>
+      <p>Tri darn o waith wedi'u henwi, pob un gyda chwestiwn clir, pris clir a diwedd clir.</p>
+    </div>
+    <div class="grid g3 offers">
+      <a class="tile tile-yellow" href="{{ root }}cy/tystiolaeth-tendr.html">
+        <span class="offer-num">01</span>
+        <p class="eyebrow">I fusnesau sy'n cynnig am gontractau cyhoeddus</p>
+        <h3>Tystiolaeth tendr</h3>
+        <p>Colli marciau ar werth cymdeithasol? Rydyn ni'n adeiladu'r dystiolaeth sy'n eu hennill nhw'n ôl.</p>
+        <p class="offer-price">Gwiriad am ddim, yna o £7,500 + TAW</p>
+        <span class="arrow-link">Gweld tystiolaeth tendr</span>
+      </a>
+      <a class="tile tile-dark" href="{{ root }}sorp-impact-reporting.html" hreflang="en">
+        <span class="offer-num">02</span>
+        <p class="eyebrow">I elusennau</p>
+        <h3>Adrodd ar effaith SORP 2026</h3>
+        <p>Adroddiad ymddiriedolwyr sy'n dangos beth newidiodd, nid dim ond beth wnaethoch chi.</p>
+        <p class="offer-price">O £550 + TAW</p>
+        <span class="arrow-link">Gweld cymorth SORP (Saesneg)</span>
+      </a>
+      <a class="tile tile-dark" href="{{ root }}income-diversification.html" hreflang="en">
+        <span class="offer-num">03</span>
+        <p class="eyebrow">I elusennau</p>
+        <h3>Adolygiad Cyfleoedd Incwm</h3>
+        <p>Ydy incwm a enillir yn werth eich egni? Penderfyniad clir i'r Bwrdd: bwrw ymlaen, treialu, gohirio neu stopio.</p>
+        <p class="offer-price">£5,000 + TAW sefydlog</p>
+        <span class="arrow-link">Gweld yr adolygiad (Saesneg)</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="block on-black">
+  <div class="wrap">
+    <div class="head">
+      <h2>Gwaith rydyn ni'n falch ohono</h2>
+      <p>Astudiaethau achos wedi'u henwi, wedi'u cyhoeddi gyda chaniatâd pob cleient. Maen nhw ar gael yn Saesneg.</p>
+    </div>
+    <a class="btn btn-yellow" href="{{ root }}work.html" hreflang="en">Darllen yr astudiaethau achos</a>
+  </div>
+</section>
+
+<section class="block on-black" style="border-top:1px solid var(--ink-line)">
+  <div class="wrap about-grid">
+    <div class="portrait">
+      <img src="/assets/img/matthew.jpg" alt="Matthew Hickey" width="400" height="400" loading="lazy">
+    </div>
+    <div>
+      <p class="eyebrow" style="color:var(--yellow)">Gyda phwy y byddwch chi'n gweithio</p>
+      <h2>Matthew Hickey</h2>
+      <p class="lead" style="color:var(--grey-light)">Mae Matthew Hickey wedi bod yn brif weithredwr elusen, yn gyfarwyddwr marchnata, yn godwr arian ac yn ymddiriedolwr, ac mae wedi cynghori'r cwmnïau a'r sefydliadau sy'n ariannu elusennau. Mae'n gwybod beth mae byrddau'n ei ofyn go iawn, beth mae cyllidwyr yn ei ddarllen go iawn, a beth mae gwerthuswyr yn ei sgorio go iawn.</p>
+      <a class="arrow-link" href="{{ root }}cy/amdanom.html">Am Matthew</a>
+    </div>
+  </div>
+</section>
+
+{% include "cta-cy.njk" %}
