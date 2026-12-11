@@ -3,18 +3,18 @@ title: Children come out talking. The funding shouldn't go quiet.
 seoDescription: "Strategy, Theory of Change and a growth and funding model for Kinspiration, a founder-led London children's charity using creativity for early intervention."
 seoTitle: "Children's charity strategy case study: Kinspiration"
 client: Kinspiration CIO, London
-order: 4
+order: 0.5
 sector: Children and young people
 services: Strategy · Theory of Change · Growth and funding model
 year: "2026"
-summary: In London schools, Kinspiration's Power of YOU uses storytelling and creative activity to help children who would rather be invisible to be seen. As it grew, delivery, fundraising and building the organisation all fell to its founder. We helped her step back and build a case for the next stage.
+summary: In London schools, Kinspiration's Power of YOU uses storytelling and creative activity to help children who would rather stay invisible feel seen. As it grew, delivery, fundraising and building the organisation all fell to its founder. We helped her step back and build a case for the next stage.
 quote: "Matthew brought an independent perspective that helped me see the bigger picture. When you're so involved in delivering programmes and managing the organisation, it can be difficult to step back. His work helped us think more strategically about our impact, funding and longer-term sustainability."
 quoteBy: Annie Ahmadi-Gestoso
 quoteRole: Founder & CEO, Kinspiration CIO
 facts:
   - { n: "12", label: "children in one school's five-week cohort" }
-  - { n: "2+ yrs", label: "the wait some children face for specialist help, says the headteacher" }
-  - { n: "CIO", label: "now a registered charity, converted from a CIC" }
+  - { n: "3", label: "documents that tell one story: strategy, Theory of Change, funding model" }
+  - { n: "4", label: "audiences the case is built for: schools, trusts, councils, funders" }
 ---
 Kinspiration's *Power of YOU* is an educational, early-intervention programme for children in London schools. It uses storytelling, arts and crafts and creative activities to build confidence, resilience, emotional regulation, communication and positive relationships. It works mainly with children facing disadvantage, SEND, EAL, and social or emotional challenges.
 
