@@ -2,6 +2,10 @@
 (function () {
   document.documentElement.classList.add('js');
   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var rootEl = document.documentElement;
+  var isCy = (rootEl.lang || '').indexOf('cy') === 0;
+  // A visitor can pause all moving parts; the choice is remembered on this device.
+  try { if (localStorage.getItem('si-motion') === 'paused') rootEl.classList.add('motion-paused'); } catch (e) {}
 
   // Mobile navigation
   var toggle = document.querySelector('.nav-toggle');
@@ -60,7 +64,7 @@
   document.querySelectorAll('[data-copy]').forEach(function (btn) {
     btn.addEventListener('click', function () {
       var text = btn.getAttribute('data-copy');
-      var done = function () { btn.textContent = 'Copied'; setTimeout(function () { btn.textContent = 'Copy'; }, 1800); };
+      var done = function () { btn.textContent = isCy ? 'Copïwyd' : 'Copied'; setTimeout(function () { btn.textContent = isCy ? 'Copïo' : 'Copy'; }, 1800); };
       var fallback = function () { try { window.getSelection().selectAllChildren(btn.previousElementSibling); } catch (e) {} };
       if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(text).then(done).catch(fallback); } else { fallback(); }
     });
@@ -79,6 +83,7 @@
   var canvas = document.getElementById('hero-canvas');
   if (!canvas || !canvas.getContext) return;
   var ctx = canvas.getContext('2d');
+  function still() { return reduceMotion || rootEl.classList.contains('motion-paused'); }
   var dpr = Math.min(window.devicePixelRatio || 1, 2);
   var W = 0, H = 0, dots = [], mouse = { x: -1e4, y: -1e4 }, t0 = performance.now(), raf, running = false;
 
@@ -126,7 +131,7 @@
     ctx.fillStyle = '#FEDB00';
     for (var i = 0; i < dots.length; i++) {
       var d = dots[i];
-      if (reduceMotion) { d.x = d.tx; d.y = d.ty; }
+      if (still()) { d.x = d.tx; d.y = d.ty; }
       else {
         var k = elapsed > d.delay ? 0.045 : 0.004;
         var wob = 2.2;
@@ -139,14 +144,14 @@
       }
       ctx.beginPath(); ctx.arc(d.x, d.y, d.r, 0, Math.PI * 2); ctx.fill();
     }
-    if (!reduceMotion) raf = requestAnimationFrame(frame);
+    if (!still()) raf = requestAnimationFrame(frame);
   }
 
   // Start (or restart) drawing whenever the canvas is visible and has a size; stop when it isn't.
   function start() {
     layout();
     if (!W || !H) { if (running) { cancelAnimationFrame(raf); running = false; } return; }
-    if (reduceMotion) { frame(performance.now()); return; }
+    if (still()) { cancelAnimationFrame(raf); running = false; frame(performance.now()); return; }
     if (!running) { running = true; raf = requestAnimationFrame(frame); }
   }
   var pending;
@@ -161,10 +166,30 @@
   if (document.fonts && document.fonts.ready) { document.fonts.ready.then(queueLayout); }
   window.addEventListener('load', queueLayout);
 
+  // Pause button for the moving dots and the scrolling logos (not needed when reduced motion is on).
+  if (!reduceMotion) {
+    var mbtn = document.createElement('button');
+    mbtn.type = 'button';
+    mbtn.className = 'motion-toggle';
+    var setLabel = function () {
+      var p = rootEl.classList.contains('motion-paused');
+      mbtn.textContent = p ? (isCy ? 'Chwarae symudiad' : 'Play motion') : (isCy ? 'Oedi symudiad' : 'Pause motion');
+    };
+    mbtn.addEventListener('click', function () {
+      var p = !rootEl.classList.contains('motion-paused');
+      rootEl.classList.toggle('motion-paused', p);
+      try { localStorage.setItem('si-motion', p ? 'paused' : 'on'); } catch (e) {}
+      setLabel();
+      start();
+    });
+    setLabel();
+    canvas.parentElement.appendChild(mbtn);
+  }
+
   canvas.parentElement.addEventListener('pointermove', function (e) { var r = canvas.getBoundingClientRect(); mouse.x = e.clientX - r.left; mouse.y = e.clientY - r.top; });
   canvas.parentElement.addEventListener('pointerleave', function () { mouse.x = -1e4; mouse.y = -1e4; });
   document.addEventListener('visibilitychange', function () {
-    if (reduceMotion) return;
+    if (still()) return;
     if (document.hidden) { cancelAnimationFrame(raf); running = false; } else { start(); }
   });
 })();
