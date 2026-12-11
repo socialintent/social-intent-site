@@ -14,6 +14,35 @@
     });
   }
 
+  // Dropdown menus: the arrow button opens and closes; Escape or a click elsewhere closes.
+  var menus = document.querySelectorAll('.has-menu');
+  function closeMenus(except) {
+    menus.forEach(function (m) {
+      if (m === except) return;
+      m.classList.remove('is-open');
+      var b = m.querySelector('.submenu-toggle'); if (b) b.setAttribute('aria-expanded', 'false');
+    });
+  }
+  menus.forEach(function (m) {
+    var b = m.querySelector('.submenu-toggle');
+    if (!b) return;
+    b.addEventListener('click', function (e) {
+      e.stopPropagation();
+      var open = m.classList.contains('is-open');
+      closeMenus(m);
+      m.classList.toggle('is-open', !open);
+      b.setAttribute('aria-expanded', String(!open));
+    });
+  });
+  document.addEventListener('click', function (e) { if (!e.target.closest('.has-menu')) closeMenus(); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') {
+      var openMenu = document.querySelector('.has-menu.is-open');
+      closeMenus();
+      if (openMenu) { var b = openMenu.querySelector('.submenu-toggle'); if (b) b.focus(); }
+    }
+  });
+
   // Self-hosted video: show the sound button only once a file has actually loaded; restart with sound on click.
   document.querySelectorAll('.video').forEach(function (fig) {
     var v = fig.querySelector('video'), btn = fig.querySelector('[data-video-sound]');
