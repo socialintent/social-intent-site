@@ -62,7 +62,7 @@ altUrl: cy/elusennau.html
   <div class="wrap">
     <div class="head"><h2>Charity work, recently</h2><p>Named case studies, published with each client's approval.</p></div>
     <div class="cases">
-      {% for cs in collections.work %}
+      {% for cs in collections.work | limit(3) %}
       <a class="case" href="{{ root }}{{ cs.url | replace('/', '', 1) }}">
         <div class="case-cover{% if loop.index == 2 %} is-yellow{% elif loop.index == 3 %} is-grey{% endif %}">
           <span class="tile-ring"></span>
