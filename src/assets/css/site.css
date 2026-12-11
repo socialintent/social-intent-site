@@ -663,3 +663,17 @@ body:has(.cta-band) .site-footer { padding-top: clamp(2.5rem, 5vw, 4rem); }
 .quiz-thanks { margin: 0; color: var(--paper); }
 
 [hidden] { display: none !important; }
+
+/* Home: numbered strands and fixed-price offers ------------------------------ */
+.strands { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.5rem, 3vw, 3rem); }
+.strands li { border-top: 1px solid var(--ink-line); padding-top: 1.4rem; display: flex; flex-direction: column; gap: .7rem; }
+.strand-num { font-family: var(--font-display); font-weight: 700; font-size: clamp(2.6rem, 5vw, 3.6rem); line-height: 1; color: var(--yellow); }
+.strands h3 { margin: 0; color: var(--paper); }
+.strands p { margin: 0; color: var(--grey-light); }
+.strands .arrow-link { color: var(--paper); margin-top: auto; padding-top: .6rem; }
+.offers .tile { min-height: 20rem; }
+.offer-num { font-family: var(--font-display); font-weight: 700; font-size: 1rem; letter-spacing: .1em; opacity: .7; }
+.offers .eyebrow { margin: 0; font-size: .75rem; }
+.offer-price { font-family: var(--font-display); font-weight: 700; margin-top: .4rem !important; }
+.tile-dark .offer-price { color: var(--yellow); }
+@media (max-width: 860px) { .strands { grid-template-columns: minmax(0, 1fr); } }
