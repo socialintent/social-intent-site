@@ -54,5 +54,8 @@
       "href": "about.html"
     }
   ],
-  "founderLinkedin": ""
+  "founderLinkedin": "",
+  "cymraeg": {
+    "listed": false
+  }
 }

@@ -1,0 +1,53 @@
+---
+layout: base.njk
+lang: cy
+title: Cysylltu
+seoTitle: "Trefnwch alwad 30 munud am ddim"
+description: "Trefnwch alwad 30 munud am ddim gyda Social Intent, neu anfonwch neges. Dim gwerthu caled. Wedi'n lleoli yng Ngogledd Cymru, yn gweithio gydag elusennau a chwmnïau ledled y DU."
+permalink: cy/cysylltu.html
+altUrl: contact.html
+---
+{% set heroEyebrow = "Cysylltu" %}
+{% set heroTitle = "Gadewch i ni siarad." %}
+{% set heroLead = "Y ffordd gyflymaf yw trefnu galwad 30 munud am ddim. Dywedwch wrthym ni ar beth rydych chi'n gweithio, a byddwn ni'n dweud beth fydden ni'n ei wneud nesaf, ac ai ni yw'r bobl iawn i'w wneud. Dim gwerthu caled." %}
+{% set heroNote = "dim gwerthu<br>caled" %}
+{% set heroCta = "Trefnu galwad 30 munud" %}{% set heroCtaHref = site.calendly %}
+{% set heroLink = false %}{% set heroLinkHref = "" %}
+{% include "page-hero.njk" %}
+
+<section class="block on-soft">
+  <div class="wrap contact-grid">
+    <div>
+      <h2>Anfon neges</h2>
+      <form class="form" name="contact" method="POST" action="{{ root }}cy/diolch.html" data-netlify="true" netlify-honeypot="company-website">
+        <input type="hidden" name="form-name" value="contact">
+        <p class="sr-only"><label>Gadewch hwn yn wag <input name="company-website" tabindex="-1" autocomplete="off"></label></p>
+        <div><label for="name">Eich enw</label><input id="name" name="name" type="text" autocomplete="name" required></div>
+        <div><label for="email">E-bost</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+        <div><label for="org">Sefydliad</label><input id="org" name="organisation" type="text" autocomplete="organization"></div>
+        <div>
+          <label for="kind">Rydw i'n cysylltu fel</label>
+          <select id="kind" name="kind">
+            <option value="a charity or foundation">elusen neu ymddiriedolaeth</option>
+            <option value="a company">cwmni</option>
+            <option value="a public body">corff cyhoeddus</option>
+            <option value="something else">rhywbeth arall</option>
+          </select>
+        </div>
+        <div><label for="message">Ar beth rydych chi'n gweithio?</label><textarea id="message" name="message" required></textarea><p class="hint">Mae cwpl o linellau'n ddigon. Rydyn ni'n ateb o fewn dau ddiwrnod gwaith. Mae croeso i chi ysgrifennu yn Gymraeg.</p></div>
+        <div><button class="btn btn-yellow" type="submit">Anfon neges</button></div>
+      </form>
+    </div>
+    <div class="contact-panel">
+      <h2>Ffyrdd eraill</h2>
+      <p class="copyline"><code>{{ site.email }}</code> <button class="copy-btn" type="button" data-copy="{{ site.email }}">Copïo</button></p>
+      <p><a href="tel:{{ site.phoneHref }}">{{ site.phone }}</a></p>
+      <p><a href="{{ site.linkedin }}" rel="noopener">Social Intent ar LinkedIn</a></p>
+      <h3 style="margin-top:2rem;color:var(--paper)">Ble rydyn ni</h3>
+      <p>Swyddfa gofrestredig:<br>{% for line in site.address %}{{ line }}{% if not loop.last %}<br>{% endif %}{% endfor %}</p>
+      <p>Mae Matthew yn gweithio o Benrhyn Llŷn yng Ngogledd Cymru, ac rydyn ni'n gweithio ledled y DU: ar y safle, o bell, neu gymysgedd o'r ddau.</p>
+    </div>
+  </div>
+</section>
+
+{% include "cta-cy.njk" %}
