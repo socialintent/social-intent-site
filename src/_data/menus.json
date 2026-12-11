@@ -3,29 +3,79 @@
     "intro": "For charities, foundations and clubs",
     "all": "All charity services",
     "items": [
-      { "label": "Strategic review", "note": "A critical-friend report with decisions ready to minute", "href": "charities.html#services" },
-      { "label": "Theory of Change and impact framework", "note": "From purpose to outcomes to evidence", "href": "charities.html#services" },
-      { "label": "Income strategy and cases for support", "note": "A costed income model and funder pipeline", "href": "charities.html#services" },
-      { "label": "Income Opportunity Review", "note": "Fixed £5,000 + VAT", "href": "income-diversification.html" },
-      { "label": "SORP 2026 impact reporting", "note": "From £550 + VAT", "href": "sorp-impact-reporting.html" },
-      { "label": "Impact measurement tool", "note": "Early access", "href": "https://impact.social-intent.com" }
+      {
+        "label": "Strategic review",
+        "note": "A critical-friend report with decisions ready to minute",
+        "href": "charities.html#services"
+      },
+      {
+        "label": "Theory of Change and impact framework",
+        "note": "From purpose to outcomes to evidence",
+        "href": "charities.html#services"
+      },
+      {
+        "label": "Income strategy and cases for support",
+        "note": "A costed income model and funder pipeline",
+        "href": "charities.html#services"
+      },
+      {
+        "label": "Income Opportunity Review",
+        "note": "Fixed £5,000 + VAT",
+        "href": "income-diversification.html"
+      },
+      {
+        "label": "SORP 2026 impact reporting",
+        "note": "From £550 + VAT",
+        "href": "sorp-impact-reporting.html"
+      },
+      {
+        "label": "Impact measurement tool",
+        "note": "Early access",
+        "href": "https://impact.social-intent.com"
+      }
     ]
   },
   "companies.html": {
     "intro": "For companies and firms bidding for public contracts",
     "all": "All company services",
     "items": [
-      { "label": "Tender evidence", "note": "Free Check, then from £7,500 + VAT", "href": "tender-evidence.html", "featured": true },
-      { "label": "Social value strategy and measurement", "note": "What you stand for, measured honestly", "href": "companies.html#services" },
-      { "label": "Charity partnership strategy", "note": "Partnerships worth more than a cheque", "href": "companies.html#services" }
+      {
+        "label": "Tender evidence",
+        "note": "Free Check, then from £7,500 + VAT",
+        "href": "tender-evidence.html",
+        "featured": true
+      },
+      {
+        "label": "Corporate foundations",
+        "note": "Foundation or fund? Review from £4,500 + VAT",
+        "href": "corporate-foundations.html"
+      },
+      {
+        "label": "Social value strategy and measurement",
+        "note": "What you stand for, measured honestly",
+        "href": "companies.html#services"
+      },
+      {
+        "label": "Charity partnership strategy",
+        "note": "Partnerships worth more than a cheque",
+        "href": "companies.html#services"
+      }
     ]
   },
   "about.html": {
     "intro": "Who we are and how we work",
     "all": "About Social Intent",
     "items": [
-      { "label": "How we work", "note": "The Strategic Insight Model™", "href": "how-we-work.html" },
-      { "label": "Straight answers", "note": "Fees, timings and what to expect", "href": "questions.html" }
+      {
+        "label": "How we work",
+        "note": "The Strategic Insight Model™",
+        "href": "how-we-work.html"
+      },
+      {
+        "label": "Straight answers",
+        "note": "Fees, timings and what to expect",
+        "href": "questions.html"
+      }
     ]
   }
 }
