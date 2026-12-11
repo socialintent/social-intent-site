@@ -3,7 +3,7 @@ layout: base.njk
 title: Tender social value
 seoTitle: "Win back the social value marks your tenders lose"
 description: "Social value support for firms bidding for public contracts in Wales and the North West: a Tender Social Value Check, fixed-fee bid support and delivery reporting."
-permalink: tenders.html
+permalink: social-value-tenders.html
 faq:
   - { q: "Who is this for?", a: "Managing directors and bid managers at firms that bid for public contracts in Wales and the North West, such as construction, facilities, care, transport and IT suppliers. Usually tier-two suppliers that are too small to have their own social value team." }
   - { q: "What do you need for a Check?", a: "Your last social value response, the evaluator's feedback or score, and the tender's published scoring criteria. Or a live tender you are about to submit, with its criteria." }
@@ -130,12 +130,12 @@ faq:
 {% set qaEntities = [] %}
 {% for item in faq %}{% set qaEntities = (qaEntities.push({ "@type": "Question", "name": item.q, "acceptedAnswer": { "@type": "Answer", "text": item.a } }), qaEntities) %}{% endfor %}
 <script type="application/ld+json">{{ { "@context": "https://schema.org", "@graph": [
-  { "@type": "Service", "name": "Social Value Bid Partner", "serviceType": "Social value support for public tenders", "description": "Social value support for firms bidding for public contracts: a Tender Social Value Check, a Tender-Ready Plan, live bid support and an outsourced social value team.", "provider": { "@id": site.url + "/#organization" }, "areaServed": [ { "@type": "AdministrativeArea", "name": "Wales" }, { "@type": "AdministrativeArea", "name": "North West England" } ], "audience": { "@type": "BusinessAudience", "audienceType": "Firms bidding for public contracts" }, "url": site.url + "/tenders", "offers": [
+  { "@type": "Service", "name": "Social Value Bid Partner", "serviceType": "Social value support for public tenders", "description": "Social value support for firms bidding for public contracts: a Tender Social Value Check, a Tender-Ready Plan, live bid support and an outsourced social value team.", "provider": { "@id": site.url + "/#organization" }, "areaServed": [ { "@type": "AdministrativeArea", "name": "Wales" }, { "@type": "AdministrativeArea", "name": "North West England" } ], "audience": { "@type": "BusinessAudience", "audienceType": "Firms bidding for public contracts" }, "url": site.url + "/social-value-tenders", "offers": [
     { "@type": "Offer", "name": "Tender Social Value Check", "priceCurrency": "GBP", "priceSpecification": { "@type": "PriceSpecification", "price": 495, "priceCurrency": "GBP", "valueAddedTaxIncluded": false } },
     { "@type": "Offer", "name": "Tender-Ready Plan", "priceCurrency": "GBP", "priceSpecification": { "@type": "PriceSpecification", "price": 7500, "priceCurrency": "GBP", "valueAddedTaxIncluded": false } },
     { "@type": "Offer", "name": "Live bid support, per bid", "priceCurrency": "GBP", "priceSpecification": { "@type": "PriceSpecification", "price": 2500, "priceCurrency": "GBP", "valueAddedTaxIncluded": false } },
     { "@type": "Offer", "name": "Outsourced social value team, per month", "priceCurrency": "GBP", "priceSpecification": { "@type": "PriceSpecification", "price": 1250, "priceCurrency": "GBP", "valueAddedTaxIncluded": false } }
   ] },
   { "@type": "FAQPage", "mainEntity": qaEntities },
-  { "@type": "BreadcrumbList", "itemListElement": [ { "@type": "ListItem", "position": 1, "name": "Companies", "item": site.url + "/companies" }, { "@type": "ListItem", "position": 2, "name": "Tender social value", "item": site.url + "/tenders" } ] }
+  { "@type": "BreadcrumbList", "itemListElement": [ { "@type": "ListItem", "position": 1, "name": "Companies", "item": site.url + "/companies" }, { "@type": "ListItem", "position": 2, "name": "Tender social value", "item": site.url + "/social-value-tenders" } ] }
 ] } | dump | safe }}</script>
