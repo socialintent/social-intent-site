@@ -113,7 +113,25 @@
     <nav id="site-nav" class="site-nav" aria-label="Main">
       <ul>
         {% for item in site.nav %}
+        {% set m = menus[item.href] %}
+        {% if m %}
+        {% set mid = "menu-" ~ (item.href | replace(".html", "")) %}
+        <li class="has-menu">
+          <a class="nav-top" href="{{ root }}{{ item.href }}"{% if page.url == '/' + item.href %} aria-current="page"{% endif %}>{{ item.label }}</a><button class="submenu-toggle" type="button" aria-expanded="false" aria-controls="{{ mid }}"><span class="sr-only">{{ item.label }} menu</span></button>
+          <div class="submenu" id="{{ mid }}">
+            <p class="submenu-intro">{{ m.intro }}</p>
+            <ul>
+              {% for s in m.items %}
+              <li><a href="{% if 'http' in s.href %}{{ s.href }}" rel="noopener{% else %}{{ root }}{{ s.href }}{% endif %}"{% if s.featured %} class="is-featured"{% endif %}><strong>{{ s.label }}</strong><span>{{ s.note }}</span></a></li>
+              {% endfor %}
+              {% if item.href == "companies.html" and site.ampersand.listed %}<li><a href="{{ root }}ampersand.html"><strong>Ampersand</strong><span>Charities and companies, one room</span></a></li>{% endif %}
+            </ul>
+            <a class="submenu-all" href="{{ root }}{{ item.href }}">{{ m.all }}</a>
+          </div>
+        </li>
+        {% else %}
         <li><a href="{{ root }}{{ item.href }}"{% if page.url == '/' + item.href %} aria-current="page"{% endif %}>{{ item.label }}</a></li>
+        {% endif %}
         {% endfor %}
         {% if site.ampersand.listed or preview %}<li><a href="{{ root }}ampersand.html" class="nav-amp"{% if page.url == '/ampersand.html' %} aria-current="page"{% endif %}><span class="nav-amp-glyph">&amp;</span>Ampersand</a></li>{% endif %}
       </ul>
@@ -153,7 +171,7 @@
       <div class="footer-col">
         <h2 class="footer-h">Find your way</h2>
         <ul class="footer-links">
-          {% for item in site.nav %}<li><a href="{{ root }}{{ item.href }}">{{ item.label }}</a></li>{% endfor %}<li><a href="{{ root }}questions.html">Straight answers</a></li>
+          {% for item in site.nav %}<li><a href="{{ root }}{{ item.href }}">{{ item.label }}</a></li>{% endfor %}<li><a href="{{ root }}tender-evidence.html">Tender evidence</a></li><li><a href="{{ root }}how-we-work.html">How we work</a></li><li><a href="{{ root }}questions.html">Straight answers</a></li>
           <li><a href="{{ root }}contact.html">Contact</a></li>
           {% if site.ampersand.listed or preview %}<li><a href="{{ root }}ampersand.html">Ampersand</a></li>{% endif %}
         </ul>
