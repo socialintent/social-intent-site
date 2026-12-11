@@ -340,7 +340,7 @@ p { margin: 0 0 1em; }
 .case-stat strong { display: block; font-size: clamp(3rem, 5vw, 4.4rem); }
 .case-stat span { display: block; font-family: var(--font-body); font-weight: 400; font-size: 1rem; letter-spacing: 0; margin-top: .4rem; opacity: .8; }
 .case-body { padding: 1.3rem 1.4rem 1.5rem; display: flex; flex-direction: column; gap: .5rem; flex-grow: 1; }
-.case-body h3 { font-size: var(--t-3); margin: 0; }
+.case-body h3 { font-size: var(--t-3); margin: 0; color: var(--black); }
 .case-body p { margin: 0; font-size: 1rem; color: #4B4A44; }
 .case-body .arrow-link { margin-top: auto; padding-top: 1rem; font-size: .95rem; }
 @media (max-width: 900px) { .cases { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
