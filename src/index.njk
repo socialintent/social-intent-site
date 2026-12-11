@@ -31,14 +31,6 @@ permalink: index.html
   <span class="hero-scroll">Scroll</span>
 </section>
 
-<section class="block-s">
-  <div class="wrap">
-    <h2>What is Social Intent?</h2>
-    <p class="lead" style="max-width:62ch">Social Intent is a UK consultancy led by Matthew Hickey that helps charities, foundations and companies with strategy, impact measurement, social value and charity partnerships. It works as a critical friend: clear on purpose, honest about evidence, and practical about income.</p>
-    <p><a class="arrow-link" href="/questions">Straight answers to common questions</a></p>
-  </div>
-</section>
-
 <div class="marquee" aria-label="Organisations we have worked with">
   <div class="marquee-track">
     {% for pass in [1, 2] %}
@@ -90,80 +82,73 @@ permalink: index.html
     <span class="handwritten">murky?</span>
   </div>
   <div class="clarity-text">
-    <p class="eyebrow" style="color:var(--yellow)">What we do</p>
+    <p class="eyebrow" style="color:var(--yellow)">A critical friend</p>
     <h2>When all around you is murky, we help you see the light.</h2>
-    <p class="lead">Four things, done properly, in whatever order your organisation needs them.</p>
+    <p class="lead">Three things, done properly, in whatever order your organisation needs them.</p>
   </div>
 </section>
 
-<section class="loop-band" aria-label="Two organisations connecting">
-  <video class="loop-video" autoplay muted loop playsinline preload="metadata" poster="/assets/img/connection-poster.jpg" aria-hidden="true">
-    <source src="/assets/video/connection-loop.mp4" type="video/mp4">
-  </video>
-  <p class="loop-caption">Impact happens in the connections.</p>
-</section>
-
-<section class="block-s on-black">
+<section class="block on-black">
   <div class="wrap">
-    <div class="bento">
-      <a class="tile tile-yellow span-6 tile-big" href="{{ root }}charities.html">
-        <span class="tile-ring"></span>
-        <img class="tile-icon" src="/assets/img/icons/lightbulb.svg" alt="" width="48" height="54">
-        <h3>Strategy and the critical-friend review</h3>
-        <p>What to invest in next, what to stop, and the evidence for both. Findings rated, recommendations in order, decisions ready to minute.</p>
-        <span class="arrow-link">Read more</span>
-      </a>
-      <a class="tile tile-outline span-6" href="{{ root }}charities.html">
-        <img class="tile-icon" src="/assets/img/icons/impact.svg" alt="" width="48" height="48">
-        <h3>Theory of Change and impact</h3>
-        <p>From what you do to what changes, in a form funders, trustees and the new SORP can use.</p>
-        <span class="arrow-link">Read more</span>
-      </a>
-      <a class="tile tile-outline span-6" href="{{ root }}charities.html">
-        <img class="tile-icon" src="/assets/img/icons/pound.svg" alt="" width="48" height="48">
-        <h3>Income, fundraising and partnerships</h3>
-        <p>Costed income strategies, cases for support, and corporate relationships worth more than a cheque.</p>
-        <span class="arrow-link">Read more</span>
-      </a>
-      <a class="tile tile-white span-6" href="{{ root }}companies.html">
-        <span class="tile-ring" style="border-color:rgba(254,219,0,.7)"></span>
-        <img class="tile-icon" src="/assets/img/icons/people.svg" alt="" width="48" height="48">
-        <h3>Social value for business</h3>
-        <p>Choosing, measuring and reporting the social value in how you buy, give, employ and operate.</p>
-        <span class="arrow-link">Read more</span>
-      </a>
-      <a class="tile tile-yellow span-12" href="/income-diversification">
-        <span class="tile-ring"></span>
-        <p class="eyebrow">New · fixed price</p>
-        <h3>Is earned income worth your charity's energy?</h3>
-        <p>The Income Opportunity Review tests your ideas against the market and gives your Board a clear decision: proceed, pilot, park or stop. Take the ten-question readiness quiz first.</p>
-        <span class="arrow-link">See the review and take the quiz</span>
-      </a>
-      <a class="tile tile-dark span-12" href="/sorp-impact-reporting">
-        <span class="tile-ring"></span>
-        <p class="eyebrow">Charities SORP 2026</p>
-        <h3>Is your trustees' report ready to show what changed?</h3>
-        <p>A £20 guide, a £550 Impact Health Check and a fixed-price Impact Report Pack, so the impact section of your next report is clear and honest.</p>
-        <span class="arrow-link">See SORP support and prices</span>
-      </a>
-      <a class="tile tile-yellow span-12" href="/tender-evidence">
-        <span class="tile-ring"></span>
-        <p class="eyebrow">For firms bidding for public contracts</p>
-        <h3>Losing marks on the social value section of your tenders?</h3>
-        <p>We build the evidence that wins them back: outcomes, data, case studies and social value commitments you can deliver. Start with a scored Tender Evidence Check.</p>
-        <span class="arrow-link">See tender evidence</span>
-      </a>
+    <div class="head">
+      <h2>What we do</h2>
+      <p>Social Intent is a UK consultancy led by Matthew Hickey. We help charities, foundations and companies with strategy, evidence of impact, income and social value, as a critical friend: clear on purpose, honest about evidence, practical about money.</p>
     </div>
+    <ol class="strands">
+      <li>
+        <span class="strand-num" aria-hidden="true">I</span>
+        <h3>Strategy and Theory of Change</h3>
+        <p>What to invest in next, what to stop, and the thread from purpose to programmes to outcomes. Decisions ready to minute.</p>
+        <a class="arrow-link" href="{{ root }}charities.html#services">Strategy for charities</a>
+      </li>
+      <li>
+        <span class="strand-num" aria-hidden="true">II</span>
+        <h3>Evidence of impact</h3>
+        <p>What changes because of your work, measured honestly, in a form funders, trustees, evaluators and the new SORP can use.</p>
+        <a class="arrow-link" href="{{ root }}sorp-impact-reporting.html">Impact and reporting</a>
+      </li>
+      <li>
+        <span class="strand-num" aria-hidden="true">III</span>
+        <h3>Income and social value</h3>
+        <p>Costed income plans for charities. Social value and tender evidence for companies. Partnerships worth more than a cheque.</p>
+        <a class="arrow-link" href="{{ root }}companies.html">Social value for companies</a>
+      </li>
+    </ol>
   </div>
 </section>
 
 <section class="block on-soft">
   <div class="wrap">
     <div class="head">
-      <h2>The Strategic Insight Model™</h2>
-      <p>Six steps, in this order, on every assignment. Every statement labelled as evidence, stakeholder view, our interpretation or a decision for you, so you always know which is which.</p>
+      <h2>Start with a fixed price</h2>
+      <p>Three named pieces of work, each with a clear question, a clear price and a clear end.</p>
     </div>
-    {% include "method.njk" %}
+    <div class="grid g3 offers">
+      <a class="tile tile-yellow" href="{{ root }}tender-evidence.html">
+        <span class="offer-num">01</span>
+        <p class="eyebrow">For firms bidding for public contracts</p>
+        <h3>Tender evidence</h3>
+        <p>Losing marks on social value? We build the evidence that wins them back.</p>
+        <p class="offer-price">Free Check, then from £7,500 + VAT</p>
+        <span class="arrow-link">See tender evidence</span>
+      </a>
+      <a class="tile tile-dark" href="{{ root }}sorp-impact-reporting.html">
+        <span class="offer-num">02</span>
+        <p class="eyebrow">For charities</p>
+        <h3>SORP 2026 impact reporting</h3>
+        <p>A trustees' report that shows what changed, not just what you did.</p>
+        <p class="offer-price">From £550 + VAT</p>
+        <span class="arrow-link">See SORP support</span>
+      </a>
+      <a class="tile tile-dark" href="{{ root }}income-diversification.html">
+        <span class="offer-num">03</span>
+        <p class="eyebrow">For charities</p>
+        <h3>Income Opportunity Review</h3>
+        <p>Is earned income worth your energy? A clear Board decision: proceed, pilot, park or stop.</p>
+        <p class="offer-price">Fixed £5,000 + VAT</p>
+        <span class="arrow-link">See the review</span>
+      </a>
+    </div>
   </div>
 </section>
 
@@ -194,10 +179,20 @@ permalink: index.html
         <p>Matthew came in as a critical friend, and that is exactly what he was. He gave us back something we can actually use: not a strategy to sit on a shelf, but a set of decisions, in order, with the evidence behind each one.</p>
         <cite>Sarah Nelson <span>Chair of Trustees, New Dawn New Day</span></cite>
       </blockquote>
-      <div class="quote-stack">
-        <div class="quote-card"><p>Working with Matthew marked a genuine turning point for our organisation, and the quality, depth, and practical application of his research exceeded our expectations.</p><cite><b>Julie Turner</b> · Vice Chair, Montgomeryshire Community Regeneration Association</cite></div>
-        <div class="quote-card"><p>The work has given us much greater clarity around our strategy, Theory of Change, impact measurement and how we communicate our value to funders.</p><cite><b>5 On It Foundation</b> · Milton Keynes</cite></div>
-      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block on-black" style="border-top:1px solid var(--ink-line)">
+  <div class="wrap about-grid">
+    <div class="portrait">
+      <img src="/assets/img/matthew.jpg" alt="Matthew Hickey" width="400" height="400" loading="lazy">
+    </div>
+    <div>
+      <p class="eyebrow" style="color:var(--yellow)">Who you work with</p>
+      <h2>Thirty years on both sides of the table.</h2>
+      <p class="lead" style="color:var(--grey-light)">Matthew Hickey has been a charity chief executive, marketing director, fundraiser and trustee, and has advised the companies and foundations that fund charities. He knows what boards really ask, what funders really read, and what evaluators really score.</p>
+      <a class="arrow-link" href="{{ root }}about.html">About Matthew</a>
     </div>
   </div>
 </section>
@@ -217,27 +212,14 @@ permalink: index.html
 </section>
 {% endif %}
 
-<section class="block on-black" style="border-top:1px solid var(--ink-line)">
-  <div class="wrap">
-    <div class="head">
-      <h2>Guides you can use on Monday</h2>
-      <p>Practical, plain-English guides from our client work. {{ site.guidePrice | money }} each as a PDF, or free when you book a call with us.</p>
-    </div>
-    <div class="guides">
-      {% for g in collections.resources | limit(3) %}{% include "guide-card.njk" %}{% endfor %}
-    </div>
-    <p style="margin-top:2rem"><a class="arrow-link" href="{{ root }}guides.html">All guides</a></p>
-  </div>
-</section>
-
 <section class="block on-soft">
   <div class="wrap">
     <div class="head">
-      <h2>Insights</h2>
-      <p>Short pieces on the questions we get asked most. New ones go out on LinkedIn first.</p>
+      <h2>Latest insight</h2>
+      <p>Short pieces on the questions we get asked most. <a class="arrow-link" href="{{ root }}insights.html">All insights</a></p>
     </div>
     <ul class="posts">
-      {% for post in collections.insights | limit(3) %}
+      {% for post in collections.insights | limit(1) %}
       <li><a class="post" href="{{ root }}{{ post.url | replace('/', '', 1) }}">
         <time datetime="{{ post.date | isoDate }}">{{ post.date | readableDate }}</time>
         <h3>{{ post.data.title }}</h3>
