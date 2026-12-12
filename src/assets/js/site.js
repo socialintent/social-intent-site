@@ -77,6 +77,27 @@
     if (img.complete && img.naturalWidth === 0 && img.src) { img.src = img.src; }
   });
 
+  // Pause button for the scrolling logo strip (not needed when reduced motion is on).
+  var marquee = document.querySelector('.marquee');
+  if (marquee && !reduceMotion) {
+    var mbtn = document.createElement('button');
+    mbtn.type = 'button';
+    mbtn.className = 'motion-toggle';
+    var setLabel = function () {
+      var p = rootEl.classList.contains('motion-paused');
+      mbtn.textContent = p ? (isCy ? 'Chwarae' : 'Play') : (isCy ? 'Oedi' : 'Pause');
+      mbtn.setAttribute('aria-label', p ? (isCy ? 'Chwarae’r logos' : 'Play the scrolling logos') : (isCy ? 'Oedi’r logos' : 'Pause the scrolling logos'));
+    };
+    mbtn.addEventListener('click', function () {
+      var p = !rootEl.classList.contains('motion-paused');
+      rootEl.classList.toggle('motion-paused', p);
+      try { localStorage.setItem('si-motion', p ? 'paused' : 'on'); } catch (e) {}
+      setLabel();
+    });
+    setLabel();
+    marquee.appendChild(mbtn);
+  }
+
   // Hero: a field of yellow dots that drifts in and settles into the three rings of the logo.
   // One dot per "person or data point"; the shape only exists when they're all there.
   // On small screens the canvas is hidden by CSS and static dotted SVG rings take its place.
@@ -166,25 +187,6 @@
   if (document.fonts && document.fonts.ready) { document.fonts.ready.then(queueLayout); }
   window.addEventListener('load', queueLayout);
 
-  // Pause button for the moving dots and the scrolling logos (not needed when reduced motion is on).
-  if (!reduceMotion) {
-    var mbtn = document.createElement('button');
-    mbtn.type = 'button';
-    mbtn.className = 'motion-toggle';
-    var setLabel = function () {
-      var p = rootEl.classList.contains('motion-paused');
-      mbtn.textContent = p ? (isCy ? 'Chwarae symudiad' : 'Play motion') : (isCy ? 'Oedi symudiad' : 'Pause motion');
-    };
-    mbtn.addEventListener('click', function () {
-      var p = !rootEl.classList.contains('motion-paused');
-      rootEl.classList.toggle('motion-paused', p);
-      try { localStorage.setItem('si-motion', p ? 'paused' : 'on'); } catch (e) {}
-      setLabel();
-      start();
-    });
-    setLabel();
-    canvas.parentElement.appendChild(mbtn);
-  }
 
   canvas.parentElement.addEventListener('pointermove', function (e) { var r = canvas.getBoundingClientRect(); mouse.x = e.clientX - r.left; mouse.y = e.clientY - r.top; });
   canvas.parentElement.addEventListener('pointerleave', function () { mouse.x = -1e4; mouse.y = -1e4; });
