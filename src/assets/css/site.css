@@ -698,3 +698,71 @@ body:has(.cta-band) .site-footer { padding-top: clamp(2.5rem, 5vw, 4rem); }
 
 /* Grey labels on white cards inside black sections */
 .on-black .case .muted, .on-black .case-body .muted { color: var(--grey-dark); }
+
+/* Lighter look (Dec 2026) ----------------------------------------------------
+   White header, yellow heroes, light content sections. Black is kept for
+   accents beside yellow (the two doors, the clarity panel) and the footer. */
+.site-header { background: var(--paper); color: var(--black); border-bottom: 1px solid var(--rule); }
+.site-nav a { color: #3A3934; }
+.site-nav a:hover, .site-nav a[aria-current="page"] { color: var(--black); }
+.nav-amp { color: var(--black) !important; }
+.nav-toggle { border-color: var(--black); }
+.nav-toggle-bar, .nav-toggle-bar::before, .nav-toggle-bar::after { background: var(--black); }
+.submenu-toggle { color: #3A3934; }
+.has-menu:hover .submenu-toggle, .has-menu.is-open .submenu-toggle { color: var(--black); }
+.submenu > * { background: var(--paper); }
+.submenu-intro, .submenu ul, .site-nav .submenu .submenu-all { border-color: var(--rule) !important; }
+.submenu { filter: drop-shadow(0 10px 24px rgba(0,0,0,.10)); }
+.submenu-intro { color: var(--grey-dark); }
+.site-nav .submenu a { color: var(--black); }
+.site-nav .submenu a:hover, .site-nav .submenu a:focus-visible { background: var(--paper-soft); }
+.submenu a span { color: var(--grey-dark); }
+.site-nav .submenu a.is-featured strong { color: var(--black); box-shadow: inset 0 -.45em 0 var(--yellow); }
+.site-nav .submenu .submenu-all { color: var(--black); }
+.lang-switch { color: var(--black); border-color: var(--rule); }
+.lang-switch:hover { border-color: var(--black); color: var(--black); }
+.header-cta.btn-yellow { background: var(--black); color: var(--paper); border-color: var(--black); }
+@media (max-width: 1060px) {
+  .site-nav { background: var(--paper); border-bottom: 1px solid var(--rule); box-shadow: 0 12px 24px rgba(0,0,0,.08); }
+  .site-nav a { color: var(--black); border-bottom-color: var(--rule); }
+  .has-menu { border-bottom-color: var(--rule); }
+  .submenu-toggle { color: var(--black); }
+}
+
+.hero, .page-hero { background: var(--yellow); color: var(--black); }
+.hero h1, .page-hero h1 { color: var(--black); }
+.hero h1 em, .page-hero h1 em { color: var(--black); box-shadow: inset 0 -.32em 0 var(--paper); }
+.hero .lead, .page-hero .lead { color: #2B2A26; }
+.hero .eyebrow, .page-hero .eyebrow { color: var(--black); }
+.hero .eyebrow::before, .page-hero .eyebrow::before { border-color: var(--black); }
+.hero .btn-yellow, .page-hero .btn-yellow { background: var(--black); color: var(--paper); border-color: var(--black); }
+.hero .btn-yellow:hover, .page-hero .btn-yellow:hover { background: var(--ink-2); border-color: var(--ink-2); }
+.hero .btn-ghost:hover, .page-hero .btn-ghost:hover { background: rgba(0,0,0,.06); }
+.hero-side { border-left-color: var(--black); color: #2B2A26; }
+.hero-side strong, .hero-side .handwritten { color: var(--black); }
+@media (min-width: 861px) { .hero-inner { grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); } }
+@media (max-width: 860px) { .hero-inner { padding-bottom: clamp(3rem, 6vw, 5rem); } }
+.hero + .on-yellow, .page-hero + .on-yellow { background: var(--paper-soft); }
+.page-hero a:not(.btn) { color: var(--black); text-decoration: underline; }
+.pr { border-color: var(--black); opacity: .9; }
+.pr-note { color: var(--black); }
+
+.marquee { position: relative; background: var(--paper); border-block: 1px solid var(--rule); }
+.marquee li::after { border-color: var(--yellow); }
+.motion-toggle { top: 50%; bottom: auto; left: auto; right: .6rem; transform: translateY(-50%); color: var(--black); background: var(--paper); border: 1px solid var(--rule); box-shadow: 0 0 0 .6rem var(--paper); }
+.motion-toggle:hover, .motion-toggle:focus-visible { border-color: var(--black); color: var(--black); }
+.tile-dark { background: var(--paper); color: var(--black); border: 1px solid var(--rule); }
+.tile-dark p { color: #4B4A44; }
+.on-black .tile-dark h3, .on-black .tile-dark p { color: inherit; }
+.tile-dark .offer-price { color: var(--black); }
+.on-yellow .tile-dark { color: var(--black); }
+.on-yellow .tile-dark p { color: #4B4A44; }
+.on-soft .footer-h { color: var(--grey-dark); }
+.download { background: var(--paper); border-color: var(--rule); color: var(--black); }
+.download-info .case-client { color: var(--grey-dark); }
+.download .muted { color: var(--grey-dark) !important; }
+.beliefs li { background: var(--paper); border-color: var(--rule); }
+.beliefs p { color: #4B4A44; }
+.on-soft .tile-outline { background: var(--paper); border: 1px solid var(--rule); color: var(--black); }
+.on-soft .tile-outline h3 { color: var(--black); }
+.on-soft .tile-outline p { color: #4B4A44; }
