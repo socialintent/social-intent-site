@@ -766,3 +766,11 @@ body:has(.cta-band) .site-footer { padding-top: clamp(2.5rem, 5vw, 4rem); }
 .on-soft .tile-outline { background: var(--paper); border: 1px solid var(--rule); color: var(--black); }
 .on-soft .tile-outline h3 { color: var(--black); }
 .on-soft .tile-outline p { color: #4B4A44; }
+
+/* Phones: the & badge sits on the seam between the two panels, with room above and below so it never covers text */
+@media (max-width: 700px) {
+  .doors { display: flex; flex-direction: column; }
+  .door-charity { order: 1; padding-bottom: 4rem; }
+  .doors-amp { order: 2; position: relative; left: auto; top: auto; transform: none; align-self: center; margin: -2.9rem 0; }
+  .door-company { order: 3; padding-top: 4rem; }
+}
