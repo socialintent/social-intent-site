@@ -1,3 +1,7 @@
+# Send anyone on the Netlify address to the real domain (deploy previews are unaffected)
+https://social-intent.netlify.app/*  https://www.social-intent.com/:splat  301!
+http://social-intent.netlify.app/*  https://www.social-intent.com/:splat  301!
+
 # Old WordPress URLs → new pages (keeps Google rankings and old links working)
 /testimonials/            /work.html            301
 /our-partners-of-choice/  /about.html           301
