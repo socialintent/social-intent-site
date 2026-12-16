@@ -142,7 +142,7 @@
         <li><a href="{{ root }}{{ item.href }}"{% if page.url == '/' + item.href %} aria-current="page"{% endif %}>{{ item.label }}</a></li>
         {% endif %}
         {% endfor %}
-        {% if not isCy %}<li><a href="{{ root }}platform.html" class="nav-platform"{% if page.url == '/platform.html' or page.url == '/platform' %} aria-current="page"{% endif %}>Impact Platform<span class="nav-badge">Early access</span></a></li>{% endif %}
+        {% if not isCy %}<li><a href="{{ root }}platform.html" class="nav-platform"{% if page.url == '/platform.html' or page.url == '/platform' %} aria-current="page"{% endif %}>Impact Platform</a></li>{% endif %}
         {% if site.ampersand.listed or preview %}<li><a href="{{ root }}ampersand.html" class="nav-amp"{% if page.url == '/ampersand.html' %} aria-current="page"{% endif %}><span class="nav-amp-glyph">&amp;</span>Ampersand</a></li>{% endif %}
       </ul>
     </nav>
