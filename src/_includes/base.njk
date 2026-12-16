@@ -183,7 +183,7 @@
         <ul class="footer-links">
           {% for item in navList %}<li><a href="{{ root }}{{ item.href }}">{{ item.label }}</a></li>{% endfor %}
           {% if isCy %}{% for item in T.footerExtra %}<li><a href="{{ root }}{{ item.href }}">{{ item.label }}</a></li>{% endfor %}
-          {% else %}<li><a href="{{ root }}tender-evidence.html">Tender evidence</a></li><li><a href="{{ root }}how-we-work.html">How we work</a></li><li><a href="{{ root }}questions.html">Straight answers</a></li>
+          {% else %}<li><a href="{{ root }}tender-evidence.html">Tender evidence</a></li><li><a href="{{ root }}platform.html">Impact Platform</a></li><li><a href="{{ root }}how-we-work.html">How we work</a></li><li><a href="{{ root }}questions.html">Straight answers</a></li>
           <li><a href="{{ root }}contact.html">Contact</a></li>{% endif %}
           {% if altUrl and (isCy or cyLive) %}<li><a href="{{ altHref }}" lang="{{ 'en' if isCy else 'cy' }}">{{ "English" if isCy else "Cymraeg" }}</a></li>{% endif %}
           {% if site.ampersand.listed or preview %}<li><a href="{{ root }}ampersand.html">Ampersand</a></li>{% endif %}

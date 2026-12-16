@@ -7,7 +7,7 @@
     {% if heroLead %}<p class="lead">{{ heroLead | safe }}</p>{% endif %}
     {% if heroCta or heroLink %}
     <div class="btn-row">
-      {% if heroCta %}<a class="btn btn-yellow" href="{{ heroCtaHref or (root ~ 'contact.html') }}"{% if heroCtaHref and 'http' in heroCtaHref %} rel="noopener"{% endif %}>{{ heroCta }}</a>{% endif %}
+      {% if heroCta %}<a class="btn btn-yellow" href="{{ heroCtaHref or (root ~ 'contact.html') }}"{% if heroCtaHref and 'http' in heroCtaHref %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ heroCta }}</a>{% endif %}
       {% if heroLink %}<a class="btn btn-ghost" href="{{ heroLinkHref }}">{{ heroLink }}</a>{% endif %}
     </div>
     {% endif %}
