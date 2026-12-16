@@ -774,3 +774,16 @@ body:has(.cta-band) .site-footer { padding-top: clamp(2.5rem, 5vw, 4rem); }
   .doors-amp { order: 2; position: relative; left: auto; top: auto; transform: none; align-self: center; margin: -2.9rem 0; }
   .door-company { order: 3; padding-top: 4rem; }
 }
+
+/* Impact Platform: header pill and homepage link (Dec 2026) */
+.site-nav .nav-platform { font-weight: 700; color: var(--black); background: var(--yellow); border-radius: var(--pill); padding: .35rem .8rem; display: inline-flex; align-items: center; gap: .5rem; }
+.site-nav .nav-platform::after { content: none; }
+.site-nav .nav-platform:hover, .site-nav .nav-platform[aria-current="page"] { color: var(--black); filter: brightness(.95); }
+.nav-badge { font-size: .62rem; letter-spacing: .06em; text-transform: uppercase; background: var(--black); color: var(--paper); border-radius: var(--pill); padding: .15rem .45rem .1rem; }
+@media (max-width: 900px) { .site-nav .nav-platform { display: flex; justify-content: space-between; border-radius: 12px; padding: .8rem .9rem; margin: .6rem 0; font-size: 1.3rem; } }
+.strand-software { margin: .9rem 0 0; font-size: .95rem; }
+.strand-software a { font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.head-copy p + p { margin-top: 1rem; }
+.site-nav .nav-platform { white-space: nowrap; }
+@media (min-width: 1061px) and (max-width: 1320px) { .nav-badge { display: none; } }
+.header-cta { white-space: nowrap; }
