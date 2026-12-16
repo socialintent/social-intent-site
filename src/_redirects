@@ -55,3 +55,6 @@ http://social-intent.netlify.app/*  https://www.social-intent.com/:splat  301!
 /cy/cysylltu.html  /cy/cysylltu  301!
 /cy/sefydliadau-corfforaethol.html  /cy/sefydliadau-corfforaethol  301!
 /cymraeg  /cy/  301
+/platform.html  /platform  301!
+/impact-tool  /platform  301
+/impact-tool.html  /platform  301!
