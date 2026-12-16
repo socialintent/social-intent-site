@@ -787,3 +787,4 @@ body:has(.cta-band) .site-footer { padding-top: clamp(2.5rem, 5vw, 4rem); }
 .site-nav .nav-platform { white-space: nowrap; }
 @media (min-width: 1061px) and (max-width: 1320px) { .nav-badge { display: none; } }
 .header-cta { white-space: nowrap; }
+.procurement-note { margin: 1.5rem 0 0; padding: 1rem 1.2rem; border-left: 4px solid var(--yellow); background: var(--paper); border-radius: 0 12px 12px 0; font-size: .98rem; max-width: 46em; }
