@@ -788,3 +788,12 @@ body:has(.cta-band) .site-footer { padding-top: clamp(2.5rem, 5vw, 4rem); }
 @media (min-width: 1061px) and (max-width: 1320px) { .nav-badge { display: none; } }
 .header-cta { white-space: nowrap; }
 .procurement-note { margin: 1.5rem 0 0; padding: 1rem 1.2rem; border-left: 4px solid var(--yellow); background: var(--paper); border-radius: 0 12px 12px 0; font-size: .98rem; max-width: 46em; }
+/* Newsletter sign-up (Dec 2026) */
+.signup-grid { display: grid; gap: 2rem; grid-template-columns: 1fr; align-items: start; }
+@media (min-width: 900px) { .signup-grid { grid-template-columns: 1fr 1fr; gap: 3rem; } }
+.su-interest { border: 0; padding: 0; margin: 0; display: grid; gap: .5rem; }
+.su-interest legend { font-family: var(--font-display); font-weight: 700; margin-bottom: .35rem; padding: 0; }
+.su-interest label, .su-consent { display: flex; gap: .6rem; align-items: flex-start; font-family: var(--font-body); font-weight: 400; }
+.form .su-interest input, .form .su-consent input { width: auto; margin-top: .25rem; flex: none; }
+.su-consent { font-size: .95rem; }
+.form .su-consent, .form .su-interest label { font-family: var(--font-body); font-weight: 400; }

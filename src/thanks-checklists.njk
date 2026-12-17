@@ -1,0 +1,22 @@
+---
+layout: base.njk
+title: Your checklists
+description: Your Social Intent readiness checklists.
+permalink: thanks-checklists.html
+noindex: true
+---
+{% set heroEyebrow = "You're on the list" %}
+{% set heroTitle = "Thanks. <em>Your checklists are here.</em>" %}
+{% set heroLead = "Download the one you need now, or both. The monthly note comes from us, and every one has an unsubscribe link." %}
+{% set heroNote = "" %}
+{% set heroCta = false %}{% set heroLink = "Back to the home page" %}{% set heroLinkHref = root ~ "index.html" %}
+{% include "page-hero.njk" %}
+<section class="block">
+  <div class="wrap">
+    <div class="grid g2">
+      <div class="quote-card light"><h3>For charities: SORP 2026 impact readiness</h3><p>One page, ten checks, for trustees and finance leads, with the tier you are in and what to do about gaps.</p><p><a class="btn btn-black" href="{{ root }}assets/downloads/Social-Intent-SORP-impact-readiness-checklist.pdf" download>Download the SORP checklist (PDF)</a></p></div>
+      <div class="quote-card light"><h3>For companies: social value readiness</h3><p>One page, six checks, to test whether your tender answers and reports rest on evidence you can show.</p><p><a class="btn btn-black" href="{{ root }}assets/downloads/Social-Intent-social-value-readiness-checklist.pdf" download>Download the social value checklist (PDF)</a></p></div>
+    </div>
+    <p style="margin-top:1.5rem">Want a second pair of eyes on yours? <a class="arrow-link" href="{{ site.calendly }}" rel="noopener">Book a free 30-minute call</a></p>
+  </div>
+</section>

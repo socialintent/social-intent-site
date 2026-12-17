@@ -1,0 +1,23 @@
+{# Newsletter sign-up. Set signupFocus to "charities" or "companies" before including to pre-tick one. #}
+<section class="block on-soft" id="signup">
+  <div class="wrap signup-grid">
+    <div>
+      <p class="eyebrow">One practical idea a month</p>
+      <h2>Get the checklist, and a short note each month.</h2>
+      <p>Pick your side and you get a one-page readiness checklist straight away, then one practical idea a month: no padding, no sales sequence. Unsubscribe any time.</p>
+    </div>
+    <form class="form" name="newsletter" method="POST" action="{{ root }}thanks-checklists.html" data-netlify="true" netlify-honeypot="company-website">
+      <input type="hidden" name="form-name" value="newsletter">
+      <p class="sr-only"><label>Leave this empty <input name="company-website" tabindex="-1" autocomplete="off"></label></p>
+      <div><label for="su-email">Email</label><input id="su-email" name="email" type="email" autocomplete="email" required></div>
+      <div><label for="su-name">First name (optional)</label><input id="su-name" name="name" type="text" autocomplete="given-name"></div>
+      <fieldset class="su-interest">
+        <legend>I'm interested in</legend>
+        <label><input type="checkbox" name="interest" value="charities"{% if signupFocus != "companies" %} checked{% endif %}> Charity and foundation topics (SORP, income, impact)</label>
+        <label><input type="checkbox" name="interest" value="companies"{% if signupFocus == "companies" %} checked{% endif %}> Company topics (social value, tenders, giving)</label>
+      </fieldset>
+      <label class="su-consent"><input type="checkbox" name="consent" value="yes" required> Yes, send me the checklist and the monthly note. I can unsubscribe at any time. <a href="{{ root }}privacy.html">Privacy notice</a>.</label>
+      <div><button class="btn btn-black" type="submit">Send me the checklist</button></div>
+    </form>
+  </div>
+</section>
