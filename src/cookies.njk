@@ -1,0 +1,34 @@
+---
+layout: base.njk
+title: Cookies
+seoTitle: "Cookies"
+description: "Which cookies and similar technologies the Social Intent website uses, why we don't show a cookie banner, and how to control what is stored on your device."
+permalink: cookies.html
+---
+{% set heroEyebrow = "Cookies · Last updated December 2026" %}
+{% set heroTitle = "Cookies" %}
+{% set heroLead = "The short version: this website sets no cookies that need your consent, so you won't see a cookie banner." %}
+{% set heroNote = "no tracking,<br>no banner" %}
+{% set heroCta = false %}{% set heroLink = false %}{% set heroLinkHref = "" %}
+{% include "page-hero.njk" %}
+<div class="block"><div class="wrap"><div class="prose">
+
+<h2>What this website stores on your device</h2>
+<ul>
+<li><strong>Your pause setting.</strong> If you press the Pause button on the scrolling client logos, your browser keeps one small setting, called <code>si-motion</code>, so the logos stay paused next time. It holds the word "paused" or "on". It is only set when you press the button, and it is never sent to us.</li>
+<li><strong>Analytics.</strong> We use Plausible Analytics to count visits. It uses no cookies, stores nothing on your device, does not follow you across websites and does not keep your IP address. It tells us things like which pages are read, roughly where visitors come from and what type of device they use, in aggregate.</li>
+<li><strong>Our forms.</strong> The contact, newsletter and quiz forms do not set cookies. What you type goes to us through our website host, Netlify. See the <a href="{{ root }}privacy.html">privacy notice</a> for what we do with it.</li>
+</ul>
+<p>That is everything. We don't use advertising cookies, social media tracking pixels or embedded videos from other companies.</p>
+
+<h2>Sites you click through to</h2>
+<p>Booking a call takes you to Calendly, buying a guide takes you to Payhip, and our LinkedIn and Instagram links take you to those services. We don't embed any of them, so nothing is loaded from them until you click. Once you are on their sites, they set their own cookies under their own policies.</p>
+<p>The Impact Platform at impact.social-intent.com is a separate service. If you sign in, it stores what it needs to keep you signed in.</p>
+
+<h2>Why there is no cookie banner</h2>
+<p>UK law (the Privacy and Electronic Communications Regulations) asks for your consent before a website stores information on your device, unless it is needed for something you have asked for. Because we only use the items above, we don't need to ask. If we ever add something that does need your consent, such as advertising or social media tracking, we will ask first and update this page.</p>
+
+<h2>Controlling what is stored</h2>
+<p>You can delete or block cookies and site data in your browser's settings, and the website will still work. If you want to ask us anything about this page, email <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
+
+</div></div></div>

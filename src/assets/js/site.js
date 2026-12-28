@@ -51,6 +51,15 @@
   document.querySelectorAll('.video').forEach(function (fig) {
     var v = fig.querySelector('video'), btn = fig.querySelector('[data-video-sound]');
     if (!v || !btn) return;
+    var pbtn = fig.querySelector('[data-video-pause]');
+    // Anyone who asks their device for reduced motion gets a still frame; everyone can pause or play.
+    if (pbtn) {
+      var setP = function () { var paused = v.paused; pbtn.textContent = paused ? 'Play' : 'Pause'; pbtn.setAttribute('aria-pressed', String(paused)); pbtn.setAttribute('aria-label', paused ? 'Play the film' : 'Pause the film'); };
+      if (reduceMotion) { v.removeAttribute('autoplay'); v.pause(); }
+      pbtn.addEventListener('click', function () { if (v.paused) { v.play().catch(function () {}); } else { v.pause(); } });
+      v.addEventListener('play', setP); v.addEventListener('pause', setP);
+      v.addEventListener('loadeddata', function () { if (v.videoWidth > 0) { pbtn.hidden = false; setP(); } });
+    }
     v.addEventListener('loadeddata', function () { if (v.videoWidth > 0) btn.hidden = false; });
     v.addEventListener('error', function () { btn.hidden = true; fig.classList.add('video-missing'); }, true);
     btn.addEventListener('click', function () {

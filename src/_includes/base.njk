@@ -39,7 +39,6 @@
 <meta name="theme-color" content="#000000">
 <link rel="preload" href="/assets/fonts/josefin-sans-latin-f9896b.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/source-sans-3-latin-44fe08.woff2" as="font" type="font/woff2" crossorigin>
-{% if sora or site.ampersand.listed or preview %}<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&display=swap">{% endif %}
 <link rel="stylesheet" href="/assets/css/site.css">
 {# Structured data: the organisation and website on every page, plus article or person data where it applies #}
 {% set orgId = site.url + "/#organization" %}
@@ -194,7 +193,7 @@
         <h2 class="footer-h">Social Intent Limited</h2>
         <p>{{ T.registeredOffice if isCy else "Registered office:" }}<br>{% for line in site.address %}{{ line }}{% if not loop.last %}<br>{% endif %}{% endfor %}</p>
         <p>{{ T.registeredIn if isCy else "Registered in England and Wales, company number" }} {{ site.companyNumber }}. {{ T.vat if isCy else "VAT number" }} {{ site.vatNumber }}.</p>
-        <p><a href="{{ root }}privacy.html">{{ T.privacy if isCy else "Privacy" }}</a> · <a href="{{ root }}terms.html">{{ T.terms if isCy else "Terms" }}</a> · © {{ buildYear }} Social Intent Limited</p>
+        <p><a href="{{ root }}privacy.html">{{ T.privacy if isCy else "Privacy" }}</a> · <a href="{{ root }}terms.html">{{ T.terms if isCy else "Terms" }}</a>{% if not isCy %} · <a href="{{ root }}refunds.html">Refunds</a> · <a href="{{ root }}cookies.html">Cookies</a> · <a href="{{ root }}accessibility.html">Accessibility</a>{% endif %} · © {{ buildYear }} Social Intent Limited</p>
       </div>
     </div>
   </div>

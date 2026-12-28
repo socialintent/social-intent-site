@@ -1,0 +1,42 @@
+---
+layout: base.njk
+title: Accessibility
+seoTitle: "Accessibility statement"
+description: "How accessible the Social Intent website is, how we test it, what we know still needs work, and how to tell us about a problem."
+permalink: accessibility.html
+---
+{% set heroEyebrow = "Accessibility · Last updated December 2026" %}
+{% set heroTitle = "Accessibility statement" %}
+{% set heroLead = "We want everyone to be able to use this website. Here is what we've done, how we check, and what to do if something gets in your way." %}
+{% set heroNote = "for everyone,<br>not most people" %}
+{% set heroCta = false %}{% set heroLink = false %}{% set heroLinkHref = "" %}
+{% include "page-hero.njk" %}
+<div class="block"><div class="wrap"><div class="prose">
+
+<h2>Our standard</h2>
+<p>We aim to meet the Web Content Accessibility Guidelines (WCAG) 2.2 at level AA. We haven't had the site independently audited, so we don't claim full conformance. What we can say is what we've built in and what we've tested.</p>
+
+<h2>What we've built in</h2>
+<ul>
+<li>A "Skip to content" link, and a layout that works with a keyboard alone, with a clearly visible focus outline.</li>
+<li>Text alternatives for images, and a clear heading structure on every page.</li>
+<li>Labelled form fields, with browser autofill supported.</li>
+<li>High-contrast colours, text that can be enlarged, and pages that adapt to small screens.</li>
+<li>Moving parts you can stop: the scrolling client logos have a Pause button and respect your device's "reduce motion" setting, and our films can be paused.</li>
+<li>Plain, direct English.</li>
+</ul>
+
+<h2>How we test</h2>
+<p>In December 2026 we ran automated checks (axe-core, against WCAG 2.2 level AA) on the main pages of the site and found no failures. Automated tools catch only part of the problems, so treat this as a starting point and not a guarantee.</p>
+
+<h2>What we know isn't perfect</h2>
+<ul>
+<li>PDF guides and case study downloads are designed for reading and printing. We haven't tested them with screen readers, and some may not be fully accessible. If you need one in another format, ask and we'll supply it.</li>
+<li>The Impact Platform at impact.social-intent.com is a separate application. We are working on its accessibility, and we haven't yet tested it to the same level.</li>
+</ul>
+
+<h2>Tell us about a problem</h2>
+<p>If you can't use something on this website, or you need information in a different format, email <a href="mailto:{{ site.email }}">{{ site.email }}</a> or ring <a href="tel:{{ site.phoneHref }}">{{ site.phone }}</a>. Tell us the page, what went wrong and what you were using. We'll reply within five working days and work out a way to get you what you need.</p>
+<p>If you aren't happy with our reply, you can contact the Equality Advisory and Support Service (EASS) at <a href="https://www.equalityadvisoryservice.com" rel="noopener">equalityadvisoryservice.com</a>.</p>
+
+</div></div></div>
